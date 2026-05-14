@@ -1,0 +1,21 @@
+{
+  "auc_roc": 0.7452,
+  "auc_pr": 0.1297,
+  "churn_rate": 0.042,
+  "features": [
+    "order_frequency",
+    "days_since_last",
+    "num_complaints",
+    "discount_used",
+    "rating_given",
+    "months_active",
+    "late_deliveries",
+    "order_value",
+    "city_enc",
+    "recency_score",
+    "loyalty_score",
+    "complaint_rate",
+    "late_rate",
+    "value_per_order"
+  ]
+}

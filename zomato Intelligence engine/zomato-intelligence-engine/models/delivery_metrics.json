@@ -1,0 +1,22 @@
+{
+  "rmse": 3.04,
+  "mae": 2.42,
+  "mape": 4.5,
+  "features": [
+    "restaurant_dist",
+    "prep_time",
+    "weather_enc",
+    "traffic_enc",
+    "rider_rating",
+    "order_value",
+    "is_weekend",
+    "hour",
+    "type_enc",
+    "city_enc",
+    "dist_x_traffic",
+    "is_peak_hour",
+    "is_bad_weather",
+    "speed_factor",
+    "order_size_bucket"
+  ]
+}
